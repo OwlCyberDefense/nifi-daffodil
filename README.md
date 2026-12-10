@@ -36,11 +36,12 @@ specific version of Daffodil. Although most schemas should work across
 different versions of Daffodil, some functionality may differ. Additionally, if
 the "Pre-compiled Schema" property is true, the provided saved parsers must be
 built using the same version of Daffodil as supported by the NiFi Daffodil
-processor. The list of NiFi Daffodil processor versions the version of Daffodil
-they are compatible with are listed below.
+processor. The list of NiFi Daffodil processor versions and the version of
+Daffodil they are compatible with are listed below.
 
 |NiFi Daffodil version |Daffodil Version |
 |----------------------|-----------------|
+|1.25                  |4.3.1            |
 |1.24                  |4.2.0            |
 |1.23                  |4.1.0            |
 |1.22                  |4.0.0            |
